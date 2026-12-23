@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:38:33.120Z",
+  "generated_at": "2027-01-01T14:38:35.053Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -130,6 +130,71 @@
       "last_pushed_at": "2026-12-10T08:20:57.114Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:14": {
+      "kind": "problem",
+      "id": "14",
+      "title": "Linear Regression Using Normal Equation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/14",
+      "path": "problems/0014-linear-regression-using-normal-equation",
+      "first_solved_at": "2026-12-23T19:22:46.564Z",
+      "last_pushed_at": "2026-12-23T19:22:46.564Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:11": {
+      "kind": "problem",
+      "id": "11",
+      "title": "Solve Linear Equations using Jacobi Method",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/11",
+      "path": "problems/0011-solve-linear-equations-using-jacobi-method",
+      "first_solved_at": "2026-12-23T19:23:51.856Z",
+      "last_pushed_at": "2026-12-23T19:23:51.856Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:12": {
+      "kind": "problem",
+      "id": "12",
+      "title": "Singular Value Decomposition (SVD) of 2x2 Matrix",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/12",
+      "path": "problems/0012-singular-value-decomposition-svd-of-2x2-matrix",
+      "first_solved_at": "2026-12-23T19:24:30.875Z",
+      "last_pushed_at": "2026-12-23T19:24:30.875Z",
+      "language": "python",
+      "lines": 37
+    },
+    "problem:13": {
+      "kind": "problem",
+      "id": "13",
+      "title": "Determinant of a 4x4 Matrix using Laplace's Expansion (hard)",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/13",
+      "path": "problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard",
+      "first_solved_at": "2026-12-23T19:24:43.816Z",
+      "last_pushed_at": "2026-12-23T19:24:43.816Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:16": {
+      "kind": "problem",
+      "id": "16",
+      "title": "Feature Scaling Implementation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/16",
+      "path": "problems/0016-feature-scaling-implementation",
+      "first_solved_at": "2026-12-23T20:06:43.947Z",
+      "last_pushed_at": "2026-12-23T20:06:43.947Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
